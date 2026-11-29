@@ -1,0 +1,10 @@
+<!ELEMENT operateur (clients)>
+<!ATTLIST operateur nom CDATA #REQUIRED>
+<!ELEMENT clients (client+)>
+<!ELEMENT client (nom,telephone,communications)>
+<!ATTLIST client id ID #REQUIRED type (PREPAYE|FORFAIT) #REQUIRED>
+<!ELEMENT nom (#PCDATA)>
+<!ELEMENT telephone (#PCDATA)>
+<!ELEMENT communications (appel*)>
+<!ELEMENT appel EMPTY>
+<!ATTLIST appel numero CDATA #REQUIRED date CDATA #REQUIRED duree CDATA #REQUIRED cout CDATA #REQUIRED>

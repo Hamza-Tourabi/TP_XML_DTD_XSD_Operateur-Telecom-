@@ -1,0 +1,7 @@
+operateur [nom]
+└── clients
+    └── client [id, type] +
+        ├── nom
+        ├── telephone
+        └── communications
+            └── appel [numero, date, duree, cout] *

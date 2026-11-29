@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<operateur nom="Atlas Telecom" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="operateur.xsd"><clients>
+ <client id="c1" type="FORFAIT"><nom>Amine Karim</nom><telephone>0612345678</telephone><communications><appel numero="0522001122" date="2026-10-03T09:15:00" duree="180" cout="2.40"/><appel numero="0711223344" date="2026-10-05T18:30:00" duree="420" cout="5.60"/></communications></client>
+ <client id="c2" type="PREPAYE"><nom>Sara Idrissi</nom><telephone>0712345678</telephone><communications><appel numero="0611002200" date="2026-10-04T12:00:00" duree="95" cout="1.90"/></communications></client>
+</clients></operateur>
